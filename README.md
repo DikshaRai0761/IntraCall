@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=06B6D4" alt="tailwindcss" />
   </div>
 
-  # <h3 align="center">IntraCall – Real-Time Video Conferencing App</h3>
+ # <h3 align="center">IntraCall – Real-Time Video Conferencing App</h3>
 
 <div align="center">
   A full-stack video conferencing application built using React, Node.js, Express, MongoDB, WebRTC, and Socket.IO.
@@ -25,9 +25,6 @@
 2. ⚙️ Tech Stack
 3. 🔋 Features
 4. 🤸 Quick Start
-5. 📸 Screenshots & Demo
-6. 🧠 Learning Outcomes
-7. 🚀 Future Enhancements
 
 ## 🤖 Introduction
 
@@ -91,8 +88,6 @@ cd IntraCall
 
 ### Install Dependencies
 
-Install the frontend and backend dependencies separately.
-
 ```bash
 npm install
 ```
@@ -119,43 +114,4 @@ Start the frontend:
 ```bash
 npm start
 ```
-
-**Note:** Update the installation and startup commands according to your actual frontend and backend folder structure.
-
-## 📸 Screenshots & Demo
-
-Add screenshots of the application interface and a demo video showcasing:
-
-- Creating a meeting
-- Joining a meeting using an ID
-- Real-time audio and video communication
-- Microphone and camera controls
-
-## 🧠 Learning Outcomes
-
-- Full-stack development using the MERN stack
-- Real-time communication using WebRTC
-- WebRTC signaling with Socket.IO
-- Peer-to-peer audio and video streaming
-- Backend API development using Node.js and Express
-- MongoDB integration and data management
-- Building responsive and interactive web applications
-
-## 🚀 Future Enhancements
-
-- Screen sharing functionality
-- In-meeting chat
-- Participant management
-- Meeting history
-- Virtual backgrounds
-- Improved meeting security
-- Enhanced UI and user experience
-
----
-
-### 👩‍💻 Developed By
-
-**Diksha Rai**
-
-GitHub: [DikshaRai0761](https://github.com/DikshaRai0761)
 
