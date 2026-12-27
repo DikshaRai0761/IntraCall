@@ -11,7 +11,8 @@
     <img src="https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=06B6D4" alt="tailwindcss" />
   </div>
 
- # <h3 align="center">IntraCall – Real-Time Video Conferencing App</h3>
+
+# <h3 align="center">IntraCall – Real-Time Video Conferencing App</h3>
 
 <div align="center">
   A full-stack video conferencing application built using React, Node.js, Express, MongoDB, WebRTC, and Socket.IO.
@@ -24,7 +25,6 @@
 1. 🤖 Introduction
 2. ⚙️ Tech Stack
 3. 🔋 Features
-4. 🤸 Quick Start
 
 ## 🤖 Introduction
 
@@ -44,7 +44,7 @@ This project explores the integration of frontend interfaces, backend APIs, data
 - Simple-Peer
 - Socket.IO
 - JavaScript
-- CSS / Responsive UI
+- CSS
 
 ## 🔋 Features
 
@@ -67,51 +67,3 @@ This project explores the integration of frontend interfaces, backend APIs, data
 👉 **Peer-to-Peer Communication**: Uses WebRTC and Simple-Peer to establish real-time media connections.
 
 👉 **Responsive UI**: Provides a clean and user-friendly interface designed for a smooth video conferencing experience.
-
-## 🤸 Quick Start
-
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Node.js
-- npm
-- MongoDB
-- Git
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/DikshaRai0761/IntraCall.git
-cd IntraCall
-```
-
-### Install Dependencies
-
-```bash
-npm install
-```
-
-### Configure Environment Variables
-
-Create a `.env` file in the backend directory and configure the required environment variables.
-
-```env
-MONGO_URI=your_mongodb_connection_string
-PORT=5000
-```
-
-### Run the Application
-
-Start the backend server:
-
-```bash
-npm start
-```
-
-Start the frontend:
-
-```bash
-npm start
-```
-
